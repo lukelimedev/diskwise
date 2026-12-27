@@ -1,0 +1,23 @@
+{
+  "name": "diskwise",
+  "displayName": "Diskwise",
+  "description": "Keeps the disk lean while Claude works (no _v2/_final copies, no stray scratch files, compressed outputs) and acts as a disk-space specialist: caches, build folders, duplicates, version copies, extracted archives, git bloat, verified backups, quarantine-first removal with undo.",
+  "version": "0.1.0",
+  "author": {
+    "name": "LukeLime",
+    "email": "374081107+lukelimedev@users.noreply.github.com",
+    "url": "https://github.com/lukelimedev"
+  },
+  "homepage": "https://github.com/lukelimedev/diskwise#readme",
+  "repository": "https://github.com/lukelimedev/diskwise",
+  "license": "MIT",
+  "keywords": [
+    "disk-space",
+    "cleanup",
+    "duplicates",
+    "workspace-hygiene",
+    "backup",
+    "storage",
+    "claude-code"
+  ]
+}

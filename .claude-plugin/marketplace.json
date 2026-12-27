@@ -1,0 +1,30 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "diskwise",
+  "description": "Diskwise: disk hygiene and disk-space cleanup for Claude Code.",
+  "owner": {
+    "name": "LukeLime",
+    "email": "374081107+lukelimedev@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "diskwise",
+      "source": "./",
+      "description": "Keeps the disk lean while Claude works and frees space safely: caches, build folders, duplicates, version copies, extracted archives, git bloat, verified backups.",
+      "version": "0.1.0",
+      "author": {
+        "name": "LukeLime"
+      },
+      "homepage": "https://github.com/lukelimedev/diskwise#readme",
+      "repository": "https://github.com/lukelimedev/diskwise",
+      "keywords": [
+        "disk-space",
+        "cleanup",
+        "duplicates",
+        "workspace-hygiene",
+        "backup"
+      ],
+      "category": "productivity"
+    }
+  ]
+}
